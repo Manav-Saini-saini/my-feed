@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Feed</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/images/png/fab-icon.png">
+</head>
+
+<body>
+    <section>
+        <div class="main-parent">
+            <div class="phase-one">
+                <div class="container-one">
+                    <nav class="navbar1 d-flex align-items-center justify-content-between w-100">
+                        <input hidden id="menu-bar" type="checkbox">
+                        <label for="menu-bar">
+                            <img class="menu-icon" width="24" height="24" src="./assets/images/svg/menu-icon.svg"
+                                alt="navbar">
+                        </label>
+
+                        <div class="left-right d-flex align-items-center justify-content-between w-100">
+                            <div class="left d-flex align-items-center">
+                                <div class="logo d-flex align-items-center">
+                                    <a href="#">
+                                        <img class="logo-image" width="218" height="60"
+                                            src="./assets/images/svg/logo.svg" alt="logo">
+                                    </a>
+                                </div>
+
+                                <ul class="menu m-0 p-0 d-flex ">
+                                    <li><a href="#" class="feed text-black fw-normal">Feed</a></li>
+                                    <li><a href="#" class="feed text-black fw-normal">Wallet</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="right d-flex align-items-center">
+
+                                <div class="search">
+                                    <input type="text" placeholder="Search here...">
+                                </div>
+                                <button class="search-btn" id="search-btn"><img src="./assets/images/svg/search-icon.svg" alt="search-icon"></button>
+                                
+                                <div class="toggle">
+
+                                    <input type="checkbox" id="switch">
+
+                                    <label for="switch" class=" d-block position-relative"></label>
+
+                                </div>
+
+                                <img width="57" height="57" src="./assets/images/png/nav-img.png" class="profile">
+
+                            </div>
+                        </div>
+
+                    </nav>
+                </div>
+            </div>
+            <main class="container-one d-flex align-items-start">
+                <div id="posts"></div>
+                <div class="filter-box">
+
+                    <aside class="filter fw-normal">Filters</aside>
+
+                    <div class="mobile-filter ">
+
+    <button class="active-btn ">
+        Most Liked
+    </button>
+
+    <button class="active-btn">
+        Recently Received
+    </button>
+
+</div>
+                 <label class="radio-container d-flex align-items-center position-relative">
+                        <input type="radio" name="filter">
+                        <span class="checkmark fw-normal"></span>
+                        <h2 class="most fw-normal m-0 text-black">Most Liked</h2>
+                    </label>
+                    <label class="radio-container2 d-flex align-items-center position-relative">
+                        <input type="radio" name="filter">
+                        <span class="checkmark fw-normal"></span>
+                        <h2 class="most fw-normal m-0 text-black">Recently Received</h2>
+                    </label>
+                    <div class="suggestions">
+                        <h3 class="suggestion">Suggestions for you</h3>
+
+                        <div id="suggestions-list"></div>
+
+                        <p class="copyright fw-normal ">Copyright@2021</p>
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+    </section>
+
+    <script src="./assets/secript.js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
